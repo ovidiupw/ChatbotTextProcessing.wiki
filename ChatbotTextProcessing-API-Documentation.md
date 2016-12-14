@@ -35,6 +35,6 @@ __Response Schema:__
     }
   }
   ```
----
-
 __Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/part-of-speech?acronym=NNP
+
+---
