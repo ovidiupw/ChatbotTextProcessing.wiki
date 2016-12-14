@@ -10,7 +10,7 @@ __Response Schema:__
     "title": "Get nltk part of speech based on the supplied actual-value, which is an acronym like _VBZ_, _UT_ etc.",
     "type": "object",
     "required": [ 
-      "acronym", "part-of-speech", "error"
+      "acronym", "part-of-speech", "examples", "error"
     ],
     "properties": {
       "acronym": {
@@ -18,6 +18,10 @@ __Response Schema:__
       },
       "part-of-speech": {
         "type": "string"
+      },
+      "examples": {
+        "type": "array",
+        "items": { "type": "string" }
       },
       "error": {
         "type": "boolean"
