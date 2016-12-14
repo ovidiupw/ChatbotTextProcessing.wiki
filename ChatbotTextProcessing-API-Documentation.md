@@ -1,4 +1,5 @@
 ---
+<a name="acronym-to-part-of-speech"></a>
 __Resource:__ ```/api/v1/nltk/part-of-speech?acronym=$actual-value```
 
 __Verb:__ ```GET```
