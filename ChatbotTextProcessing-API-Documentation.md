@@ -1,3 +1,4 @@
+---
 __Resource:__ ```/api/v1/nltk/sentence-annotation?sentence=$actual-sentence```
 
 __Verb:__ ```GET```
