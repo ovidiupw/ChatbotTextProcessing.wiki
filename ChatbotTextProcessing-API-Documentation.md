@@ -28,7 +28,7 @@ __Response Schema:__
     }
   }
 ```
-__Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/sentence-annotation?sentence=Hello%20there,%20my%20name%20is%20George!
+__Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/sentence-annotation?sentence=Hello%20there,%20nice%20to%20meet%20you!
 
 ---
 <a name="acronym-to-part-of-speech"></a>
