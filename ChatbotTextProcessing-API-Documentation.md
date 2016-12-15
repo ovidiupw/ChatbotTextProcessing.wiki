@@ -15,7 +15,7 @@ __Response Schema:__
       "annotatedSentence": {
         "description": "An XML document representing the processed, proofread and XML annotated input sentence",
         "type": "string"
-      }
+      },
       "error": {
         "type": "boolean"
       },
