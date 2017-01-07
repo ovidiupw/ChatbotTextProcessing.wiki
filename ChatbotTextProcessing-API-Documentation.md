@@ -1,7 +1,7 @@
 # Available routes
-1. [Sentence annotation](sentence-annotation)
-2. [NLTK acronym disambiguation](nltk-acronym-disambiguation)
-3. [Language detection](language-detection)
+1. [Sentence annotation](#sentence-annotation)
+2. [NLTK acronym disambiguation](#nltk-acronym-disambiguation)
+3. [Language detection](#language-detection)
 
 ---
 ## Sentence annotation
