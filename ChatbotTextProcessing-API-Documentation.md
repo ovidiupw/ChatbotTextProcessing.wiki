@@ -1,4 +1,11 @@
+# Available routes
+1. <a href="sentence-annotation">Sentence annotation</a>
+2. <a href="acronym-to-part-of-speech">NLTK acronym disambiguation</a>
+3. <a href="language-detection">Language detection</a>
+
 ---
+## Sentence annotation
+<a name="sentence-annotation"></a>
 __Resource:__ ```/api/v1/nltk/sentence-annotation?sentence=$actual-sentence```
 
 __Verb:__ ```GET```
@@ -31,6 +38,7 @@ __Response Schema:__
 __Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/sentence-annotation?sentence=Hello%20there,%20nice%20to%20meet%20you%21
 
 ---
+## NLTK acronym disambiguation
 <a name="acronym-to-part-of-speech"></a>
 __Resource:__ ```/api/v1/nltk/part-of-speech?acronym=$actual-value```
 
@@ -70,6 +78,7 @@ __Response Schema:__
 __Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/part-of-speech?acronym=NNP
 
 ---
+## Language detection
 <a name="language-detection"></a>
 __Resource:__ ```/api/v1/nltk//detect-language?message=$actual-value```
 
