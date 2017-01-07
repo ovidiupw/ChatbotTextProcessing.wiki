@@ -70,3 +70,36 @@ __Response Schema:__
 __Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/part-of-speech?acronym=NNP
 
 ---
+<a name="language-detection"></a>
+__Resource:__ ```/api/v1/nltk//detect-language?message=$actual-value```
+
+__Verb:__ ```GET```
+
+__Response Schema:__
+ ```javascript
+  {
+    "title": "Detect the language of the supplied message.",
+    "type": "object",
+    "required": [ 
+      "language", "error"
+    ],
+    "properties": {
+      "language": {
+        "type": "string",
+        "oneOf" ['cy', 'uk', 'hi', 'pa', 'es', 'fr', 'fi', 'cs', 'kn', 'te', 'no', 'vi', 'ko', 'ne', 'id', 'mr', 'bn', 'de', 'pt', 'th', 'zh-tw', 'lt', 'gu', 'ta', 'it', 'mk', 'nl', 'tr', 'lv', 'ja', 'et', 'af', 'ro', 'ca', 'en', 'hr', 'ml', 'da', 'hu', 'sl', 'pl', 'bg', 'ru', 'sk', 'zh-cn', 'sv', 'so', 'sw', 'sq', 'el', 'ar']
+      },
+      "error": {
+        "type": "boolean"
+      },
+      "errorMessage": {
+        "type": "string"
+      },
+      "errorId": {
+        "type": "integer"
+      }
+    }
+  }
+  ```
+__Example request:__ http://ec2-52-213-135-23.eu-west-1.compute.amazonaws.com/api/v1/nltk/detect-language?message=Hello,%20nice%20to%20meet%20you
+
+---
