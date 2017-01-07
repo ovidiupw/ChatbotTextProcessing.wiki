@@ -1,7 +1,7 @@
 # Available routes
-1. <a href="sentence-annotation">Sentence annotation</a>
-2. <a href="acronym-to-part-of-speech">NLTK acronym disambiguation</a>
-3. <a href="language-detection">Language detection</a>
+1. [Sentence annotation](sentence-annotation)
+2. [NLTK acronym disambiguation](nltk-acronym-disambiguation)
+3. [Language detection](language-detection)
 
 ---
 ## Sentence annotation
